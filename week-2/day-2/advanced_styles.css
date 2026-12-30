@@ -1,0 +1,397 @@
+/* Design tokens (light theme) */
+:root {
+    color-scheme: light;
+    --color-text: #1f2937;
+    --color-bg: #f9fafb;
+    --color-nav: #0f172a;
+    --color-accent: #38bdf8;
+    --color-tint: #e0f2fe;
+    --color-muted: #4b5563;
+    --color-primary: #0369a1;
+    --color-subtle: #f3f4f6;
+    --color-dashed: #9ca3af;
+    --color-border: #e5e7eb;
+    --color-surface: #ffffff;
+    --color-on-primary: #ffffff;
+
+    --radius: 0.75rem;
+    --speed: 0.3s;
+}
+
+/* Dark theme: only the variables change */
+:root:has(#theme-toggle:checked) {
+    color-scheme: dark;
+    --color-text: #e5e7eb;
+    --color-bg: #0b1120;
+    --color-nav: #020617;
+    --color-tint: #0c4a6e;
+    --color-muted: #cbd5e1;
+    --color-primary: #38bdf8;
+    --color-subtle: #1e293b;
+    --color-dashed: #64748b;
+    --color-border: #334155;
+    --color-surface: #1e293b;
+    --color-on-primary: #0f172a;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+    overflow-wrap: break-word;
+}
+
+/*  MOBILE (base, 320px and up)  */
+
+/* Header, nav, footer: stacked */
+header, footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--color-nav);
+    color: #fff;
+}
+
+header h1 { font-size: 1.125rem; margin: 0; }
+footer p { margin: 0; }
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.5rem 0;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+}
+
+/* Page layout: one column */
+.page-layout {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 2rem;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+main { min-width: 0; }
+
+section { margin-bottom: 2rem; }
+
+aside {
+    background: var(--color-tint);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    align-self: start;
+}
+
+/* Sample note */
+.sample-notice {
+    font-size: 0.9rem;
+    color: var(--color-muted);
+    margin: 0.5rem 0 1rem;
+}
+
+/* Filters: stacked on mobile */
+.filter-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.filter-field select,
+.filter-bar button {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--color-primary);
+    border-radius: 0.5rem;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+}
+
+.filter-bar button {
+    color: var(--color-primary);
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.filter-bar button:hover {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+}
+
+.empty-state {
+    padding: 1.5rem;
+    text-align: center;
+    background: var(--color-subtle);
+    border: 1px dashed var(--color-dashed);
+    border-radius: var(--radius);
+}
+
+/* Cards: one column */
+.card-grid {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 1.5rem;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--color-surface);
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-0.375rem);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12);
+}
+
+article a {
+    margin-top: auto;
+    color: var(--color-primary);
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 1rem;
+}
+
+.skill-list li {
+    font-size: 0.8rem;
+    padding: 0.15rem 0.6rem;
+    background: var(--color-tint);
+    border-radius: 999px;
+}
+
+/*  TABLET (768px and up)  */
+@media (min-width: 48em) {
+    header, footer {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1rem 2rem;
+    }
+
+    nav ul {
+        gap: 1.5rem;
+    }
+
+    .page-layout { padding: 2rem; }
+
+    .filter-bar {
+        flex-direction: row;
+        align-items: flex-end;
+    }
+
+    .filter-field select,
+    .filter-bar button { width: auto; }
+
+    .card-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/*  DESKTOP (1024px and up)  */
+@media (min-width: 64em) {
+    .page-layout { grid-template-columns: 3fr 1fr; }
+
+    .card-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/*  WEEK 2 ADDITIONS  */
+
+a { color: var(--color-primary); }
+header a, footer a { color: #fff; }
+
+:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
+header :focus-visible,
+footer :focus-visible { outline-color: var(--color-accent); }
+
+.theme-switch {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+/* Smooth scrolling */
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+}
+
+/* Sticky navigation from tablet up (the stacked mobile header is too tall) */
+@media (min-width: 48em) {
+    html { scroll-padding-top: 8rem; }
+    header { position: sticky; top: 0; z-index: 10; }
+}
+@media (min-width: 90em) {
+    html { scroll-padding-top: 5rem; }
+}
+
+/* Card accent stripe (::before), shown on hover and keyboard focus */
+article { position: relative; overflow: hidden; }
+
+article::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 0.25rem;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    opacity: 0;
+    transition: opacity var(--speed) ease;
+}
+
+article:hover::before,
+article:focus-within::before { opacity: 1; }
+
+/* Arrow after each card link (::after) */
+article a::after { content: " \2192"; }
+
+/* Progress bar */
+.progress {
+    height: 0.6rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--color-surface);
+}
+
+.progress-bar {
+    width: 70%;
+    height: 100%;
+    background: var(--color-primary);
+    transform-origin: left;
+    animation: fill 1.5s ease-out both;
+}
+
+@keyframes fill {
+    from { transform: scaleX(0); }
+}
+
+.progress-note { font-size: 0.9rem; margin: 0.4rem 0 1rem; }
+
+/* Loading spinner */
+.loading {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.spinner {
+    flex-shrink: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 0.2rem solid var(--color-surface);
+    border-top-color: var(--color-primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; }
+    .progress-bar { animation: none; }
+    .spinner { animation-duration: 3s; }
+    article:hover { transform: none; }
+}
+
+/*  WEEK 2, DAY 2: landing sections, job detail and profile  */
+
+.hero h2 { font-size: clamp(1.5rem, 5vw, 2.25rem); line-height: 1.2; }
+
+.button-link {
+    display: inline-block;
+    padding: 0.6rem 1.25rem;
+    border-radius: var(--radius);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    text-decoration: none;
+}
+
+/* Features use Grid: one column on mobile */
+.feature-grid,
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 1rem;
+}
+
+.panel {
+    margin: 0;
+    padding: 1.25rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.panel blockquote { margin: 0 0 0.5rem; }
+
+.apply-button {
+    width: 100%;
+    padding: 0.6rem;
+    border: 0;
+    border-radius: var(--radius);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font: inherit;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (min-width: 48em) {
+    .feature-grid { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+    .testimonial-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Large desktop (1440px and up) */
+@media (min-width: 90em) {
+    .page-layout { max-width: 85rem; }
+}
+
+/* Keep skill chips visible on the tinted sidebar */
+aside .skill-list li { background: var(--color-surface); }
