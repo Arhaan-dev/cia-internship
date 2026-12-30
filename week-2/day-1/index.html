@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System | CIA Career Intelligence</title>
+    <link rel="stylesheet" href="advanced_styles.css">
+</head>
+<body>
+    <header class="site-nav">
+        <nav aria-label="Style page sections">
+            <ul>
+                <li><a href="#colours">Colours</a></li>
+                <li><a href="#type">Type</a></li>
+                <li><a href="#buttons">Buttons</a></li>
+                <li><a href="#cards">Cards</a></li>
+                <li><a href="#loading">Loading</a></li>
+            </ul>
+        </nav>
+        <label class="theme-switch">
+            <input type="checkbox" id="theme-toggle">
+            Dark theme
+        </label>
+    </header>
+
+    <main>
+        <h1>CIA Career Intelligence: Design System</h1>
+
+        <section id="colours" aria-labelledby="colours-heading">
+            <h2 id="colours-heading">Colours</h2>
+            <div class="grid">
+                <div class="swatch swatch-primary">--color-primary</div>
+                <div class="swatch swatch-surface">--color-surface</div>
+                <div class="swatch swatch-tint">--color-tint</div>
+                <div class="swatch swatch-nav">--color-nav</div>
+            </div>
+        </section>
+
+        <section id="type" aria-labelledby="type-heading">
+            <h2 id="type-heading">Typography</h2>
+            <h3>Subheading (h3)</h3>
+            <p>Body text uses the system font with a line height of 1.6.</p>
+            <p><small>Small text for supporting notes.</small></p>
+            <p><a href="#colours">A text link</a></p>
+        </section>
+
+        <section id="buttons" aria-labelledby="buttons-heading">
+            <h2 id="buttons-heading">Buttons</h2>
+            <div class="button-row">
+                <button type="button" class="btn btn-primary">Primary</button>
+                <button type="button" class="btn btn-secondary">Secondary</button>
+                <button type="button" class="btn btn-primary" disabled>Disabled</button>
+            </div>
+        </section>
+
+        <section id="cards" aria-labelledby="cards-heading">
+            <h2 id="cards-heading">Cards</h2>
+            <p>These are sample jobs for demonstration, not real listings.</p>
+            <div class="grid">
+                <article class="card card-new">
+                    <h3>Frontend Intern</h3>
+                    <p>Sample role: React and TypeScript.</p>
+                    <button type="button" class="btn btn-primary">View details</button>
+                </article>
+                <article class="card">
+                    <h3>Backend Intern</h3>
+                    <p>Sample role: Node.js and PostgreSQL.</p>
+                    <button type="button" class="btn btn-secondary">View details</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="loading" aria-labelledby="loading-heading">
+            <h2 id="loading-heading">Loading states</h2>
+            <div class="spinner" role="img" aria-label="Loading spinner example"></div>
+            <div class="progress" role="progressbar" aria-label="Sample progress"
+                 aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar"></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
