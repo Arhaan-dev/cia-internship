@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Profile | CIA Career Intelligence</title>
+        <link rel="stylesheet" href="css/advanced_styles.css" />
+        <script src="js/js_fundamentals.js" defer></script>
+        <script src="js/jobs.js" defer></script>
+        <script src="js/profile.js" defer></script>
+            </head>
+    <body>
+        <header>
+            <h1>CIA Career Intelligence Platform</h1>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#jobs">Explore Jobs</a></li>
+                    <li><a href="index.html#career">Career Paths</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                    <li><a href="quiz/index.html">Quiz</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-toggle" />
+                Dark theme
+            </label>
+        </header>
+
+        <div class="page-layout">
+            <main>
+                <h2>Sample Candidate</h2>
+                <p>Aspiring full stack developer</p>
+                <p class="sample-notice">Sample profile for layout only.</p>
+
+                <section aria-labelledby="skills">
+                    <h3 id="skills">Skills</h3>
+                    <form id="skill-form" class="add-form">
+                        <label for="skill-input">Add a skill</label>
+                        <input type="text" id="skill-input" maxlength="30" autocomplete="off" />
+                        <button type="submit" class="add-button">Add</button>
+                    </form>
+                    <p id="skill-message" role="status"></p>
+                    <ul id="profile-skill-list" class="skill-list"></ul>
+                </section>
+
+                <section aria-labelledby="matches">
+                    <h3 id="matches">Job matches</h3>
+                    <p class="sample-notice">Scores compare your skills with sample jobs.</p>
+                    <ul id="match-list"></ul>
+                </section>
+
+                <section aria-labelledby="education">
+                    <h3 id="education">Education</h3>
+                    <p>Sample degree, Sample College</p>
+                </section>
+
+                <section aria-labelledby="projects">
+                    <h3 id="projects">Projects</h3>
+                    <div class="feature-grid">
+                        <div class="panel"><h4>Job filter</h4><p>Filters roles by skill and location.</p></div>
+                        <div class="panel"><h4>Responsive page</h4><p>Mobile-first layout with three screen sizes.</p></div>
+                    </div>
+                </section>
+            </main>
+
+            <aside aria-label="Summary">
+                <h3 id="progress-label">Profile progress (sample)</h3>
+                <div class="progress" role="progressbar" aria-labelledby="progress-label"
+                     aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar"></div>
+                </div>
+                <p class="progress-note">70% complete</p>
+            </aside>
+        </div>
+
+        <footer id="contact">
+            <p>
+                &copy; 2026 CIA Career Intelligence Platform. All rights
+                reserved.
+            </p>
+            <nav aria-label="Footer navigation">
+                <ul>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="mailto:info@example.com">Contact</a></li>
+                </ul>
+            </nav>
+        </footer>
+    </body>
+</html>
