@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Explore career opportunities, discover job recommendations, and build your professional future with CIA Career Intelligence."
+        />
+        <title>CIA Career Intelligence | Your Career Starts Here</title>
+        <link rel="stylesheet" href="css/advanced_styles.css" />
+        <script src="js/js_fundamentals.js" defer></script>
+        <script src="js/jobs.js" defer></script>
+        <script src="js/profile.js" defer></script>
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>CIA Career Intelligence Platform</h1>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#jobs">Explore Jobs</a></li>
+                    <li><a href="#career">Career Paths</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                    <li><a href="quiz/index.html">Quiz</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-toggle" />
+                Dark theme
+            </label>
+        </header>
+
+        <div class="page-layout">
+            <main id="home">
+                <section class="hero" aria-labelledby="welcome-heading">
+                    <h2 id="welcome-heading">
+                        Welcome to CIA Career Intelligence
+                    </h2>
+                    <p>
+                        Explore career opportunities, discover your potential,
+                        and build a successful professional future with us.
+                    </p>
+                    <a class="button-link" href="#jobs">Explore Opportunities</a>
+                </section>
+
+                <section id="features" aria-labelledby="features-heading">
+                    <h2 id="features-heading">Platform Features</h2>
+                    <div class="feature-grid">
+                        <div class="panel">
+                            <h3>Job search</h3>
+                            <p>Filter sample roles by skill and location.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>Job details</h3>
+                            <p>Read the duties and skills for a role.</p>
+                        </div>
+                        <div class="panel">
+                            <h3>Seeker profile</h3>
+                            <p>See skills, education and projects in one place.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="jobs" aria-labelledby="jobs-heading">
+                    <h2 id="jobs-heading">Recommended Jobs</h2>
+
+                    <p class="sample-notice">Note: these are sample jobs for demonstration, not real listings.</p>
+
+                    <div
+                        class="filter-bar"
+                        role="group"
+                        aria-label="Job filters"
+                    >
+                        <div class="filter-field">
+                            <label for="skill-filter">Skill</label>
+                            <select id="skill-filter"></select>
+                        </div>
+                        <div class="filter-field">
+                            <label for="location-filter">Location</label>
+                            <select id="location-filter"></select>
+                        </div>
+                        <button type="button" id="reset-filters">
+                            Reset filters
+                        </button>
+                    </div>
+
+                    <p id="result-count" aria-live="polite"></p>
+
+                    <p
+                        id="empty-state"
+                        class="empty-state"
+                        role="status"
+                        hidden
+                    >
+                        No sample jobs match these filters. Try a different
+                        skill or location, or reset the filters.
+                    </p>
+
+                    <div class="card-grid" id="job-list"></div>
+                </section>
+
+                <section id="testimonials" aria-labelledby="testimonials-heading">
+                    <h2 id="testimonials-heading">Testimonials</h2>
+                    <p class="sample-notice">Placeholder text for layout only. These are not real user reviews.</p>
+                    <div class="testimonial-grid">
+                        <figure class="panel">
+                            <blockquote>Sample comment about finding suitable roles.</blockquote>
+                            <figcaption>Sample user A</figcaption>
+                        </figure>
+                        <figure class="panel">
+                            <blockquote>Sample comment about understanding skill gaps.</blockquote>
+                            <figcaption>Sample user B</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section id="career" aria-labelledby="career-heading">
+                    <h2 id="career-heading">Career Development</h2>
+                    <p>
+                        Discover career pathways, identify essential skills, and
+                        plan your professional growth with AI-powered insights.
+                    </p>
+                    <a href="#contact">Explore Career Paths</a>
+                </section>
+
+                <section aria-labelledby="api-heading">
+                    <h2 id="api-heading">API Demo</h2>
+                    <p class="sample-notice">Placeholder contacts from the JSONPlaceholder test API, not real people.</p>
+                    <p id="api-status" role="status">Loading test data...</p>
+                    <ul id="api-list"></ul>
+                </section>
+
+                <section id="about" aria-labelledby="about-heading">
+                    <h2 id="about-heading">About Our Platform</h2>
+                    <p>
+                        CIA Career Intelligence helps individuals explore career
+                        opportunities and make informed career decisions.
+                    </p>
+                </section>
+            </main>
+
+            <aside aria-labelledby="tips-heading">
+                <h2 id="tips-heading">Career Tips</h2>
+                <ul>
+                    <li>Keep your resume updated with relevant skills.</li>
+                    <li>
+                        Build practical projects to strengthen your portfolio.
+                    </li>
+                </ul>
+
+                <h3 id="progress-label">Profile progress (sample)</h3>
+                <div class="progress" role="progressbar" aria-labelledby="progress-label"
+                     aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar"></div>
+                </div>
+                <p class="progress-note">70% complete</p>
+
+                <p class="loading">
+                    <span class="spinner" aria-hidden="true"></span>
+                    Finding new matches (demo)
+                </p>
+            </aside>
+        </div>
+
+        <footer id="contact">
+            <p>
+                &copy; 2026 CIA Career Intelligence Platform. All rights
+                reserved.
+            </p>
+            <nav aria-label="Footer navigation">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="mailto:info@example.com">Contact</a></li>
+                </ul>
+            </nav>
+        </footer>
+    </body>
+</html>

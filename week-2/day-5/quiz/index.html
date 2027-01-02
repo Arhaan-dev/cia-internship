@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tech Quiz | CIA Career Intelligence</title>
+        <link rel="stylesheet" href="../css/advanced_styles.css" />
+        <script src="quiz.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>CIA Career Intelligence Platform</h1>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../profile.html">My Profile</a></li>
+                </ul>
+            </nav>
+
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-toggle" />
+                Dark theme
+            </label>
+        </header>
+
+        <div class="page-layout">
+            <main>
+                <h2>Tech Quiz</h2>
+                <p>Five computer science questions from the Open Trivia Database.</p>
+
+                <button type="button" id="start-button" class="add-button">Start quiz</button>
+                <p id="quiz-status" role="status"></p>
+
+                <section id="quiz-box" class="panel" hidden>
+                    <h3 id="question"></h3>
+                    <div id="options" class="add-form"></div>
+                    <p id="feedback" role="status"></p>
+                    <button type="button" id="next-button" class="add-button" hidden>Next</button>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>
