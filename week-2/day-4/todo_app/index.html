@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>To-Do List | CIA Career Intelligence</title>
+        <link rel="stylesheet" href="../advanced_styles.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>CIA Career Intelligence Platform</h1>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../profile.html">My Profile</a></li>
+                </ul>
+            </nav>
+
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-toggle" />
+                Dark theme
+            </label>
+        </header>
+
+        <div class="page-layout">
+            <main>
+                <h2>Career To-Do List</h2>
+
+                <form id="todo-form" class="add-form">
+                    <label for="todo-input">New task</label>
+                    <input type="text" id="todo-input" maxlength="100" autocomplete="off" required />
+                    <button type="submit" class="add-button">Add task</button>
+                </form>
+
+                <p id="todo-status" role="status"></p>
+                <ul id="todo-list" class="todo-list"></ul>
+            </main>
+        </div>
+    </body>
+</html>
