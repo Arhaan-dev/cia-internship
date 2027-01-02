@@ -2,7 +2,11 @@
 
 Daily and weekly work for my 12-week Full Stack Development Internship, building the **CIA Career Intelligence Platform**.
 
+## Live demo
+[Open the latest release](week-2/day-5/)
+
 ## Planned tech stack
+
 | Layer | Technology |
 |---|---|
 | Frontend | React |
@@ -15,6 +19,7 @@ Daily and weekly work for my 12-week Full Stack Development Internship, building
 cia-internship/
 ├── README.md
 ├── .gitignore
+├── week-2/    CSS, responsive design, JavaScript, DOM, mini project
 └── week-1/
     ├── day-1/   HTML5 structure and semantics
     ├── day-2/   CSS Flexbox and Grid
@@ -40,4 +45,9 @@ The draft schema for users, companies, jobs, skills and matches is in [week-1/da
 - [x] Week 1, Day 2: CSS Flexbox and Grid
 - [x] Week 1, Day 3: JavaScript ES6+ and job filter
 - [x] Week 1, Day 4: Responsive design
-- [ ] Week 1, Day 5: Git workflow and database plan
+- [x] Week 1, Day 5: Git workflow and database plan
+- [x] Week 2, Day 1: CSS advanced
+- [x] Week 2, Day 2: Responsive design
+- [x] Week 2, Day 3: JavaScript fundamentals
+- [x] Week 2, Day 4: DOM manipulation
+- [x] Week 2, Day 5: Front-end mini project
